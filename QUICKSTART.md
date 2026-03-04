@@ -13,7 +13,7 @@ Get your portfolio up and running in 5 minutes with proper Python environment is
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/jmenichole/Portfolio-Necromancer.git
+git clone https://github.com/jlucus/Portfolio-Necromancer.git
 cd Portfolio-Necromancer
 ```
 
