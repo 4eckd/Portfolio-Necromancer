@@ -1,6 +1,6 @@
 """
 Portfolio Necromancer - Command-line interface
-Copyright (c) 2025 Portfolio Necromancer Team
+Copyright (c) 2025 4eckd and jlucus
 Licensed under MIT License - see LICENSE file for details
 """
 
@@ -32,7 +32,7 @@ Examples:
   # Create example config file
   portfolio-necromancer --init
 
-For more information, visit: https://github.com/jmenichole/Portfolio-Necromancer
+For more information, visit: https://github.com/jlucus/Portfolio-Necromancer (maintained by @4eckd and @jlucus)
         """
     )
     

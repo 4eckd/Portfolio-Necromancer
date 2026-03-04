@@ -488,7 +488,7 @@ export FIGMA_TOKEN="figd_..."
 
 - **Documentation**: Check [README.md](README.md)
 - **Examples**: See [demo.py](demo.py)
-- **Issues**: Open on [GitHub](https://github.com/jmenichole/Portfolio-Necromancer/issues)
+- **Issues**: Open on [GitHub](https://github.com/jlucus/Portfolio-Necromancer/issues)
 - **Quick Start**: See [QUICKSTART.md](QUICKSTART.md)
 
 ---
@@ -541,7 +541,7 @@ Potential integrations in development:
 - **Twitter**: Import threads showcasing work
 - **Notion**: Import project databases
 
-Vote for integrations or contribute at [GitHub Issues](https://github.com/jmenichole/Portfolio-Necromancer/issues).
+Vote for integrations or contribute at [GitHub Issues](https://github.com/jlucus/Portfolio-Necromancer/issues).
 
 ---
 

@@ -5,7 +5,9 @@ This directory contains the GitHub Pages landing page for Portfolio Necromancer.
 ## Viewing the Landing Page
 
 Once GitHub Pages is enabled for this repository, the landing page will be available at:
-- **URL**: `https://jmenichole.github.io/Portfolio-Necromancer/`
+- **URL**: `https://jlucus.github.io/Portfolio-Necromancer/`
+
+**Maintained by**: @4eckd and @jlucus
 
 ## Local Development
 
@@ -42,7 +44,7 @@ To enable GitHub Pages for this repository:
    - Folder: `/docs`
 4. Click **Save**
 5. Wait a few minutes for deployment
-6. Visit `https://jmenichole.github.io/Portfolio-Necromancer/`
+6. Visit `https://jlucus.github.io/Portfolio-Necromancer/`
 
 ## Files
 

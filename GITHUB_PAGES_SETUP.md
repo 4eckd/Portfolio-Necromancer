@@ -20,7 +20,7 @@ This guide will help you enable GitHub Pages for the Portfolio Necromancer proje
 
 ### Step 1: Enable GitHub Pages
 
-1. Go to your repository: https://github.com/jmenichole/Portfolio-Necromancer
+1. Go to your repository: https://github.com/jlucus/Portfolio-Necromancer
 2. Click on **Settings** tab
 3. Scroll down to **Pages** section (under "Code and automation")
 4. Under **Build and deployment**:
@@ -40,7 +40,7 @@ This guide will help you enable GitHub Pages for the Portfolio Necromancer proje
 Once deployed, your landing page will be available at:
 - **URL**: https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/
 
-For this repository: https://jmenichole.github.io/Portfolio-Necromancer/
+For this repository: https://jlucus.github.io/Portfolio-Necromancer/
 
 ## What Was Created
 
@@ -100,8 +100,10 @@ git push origin main
 - **Option B** (if you used subdirectory): https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/demo/
 
 For this repository specifically:
-- https://jmenichole.github.io/Portfolio-Necromancer/
-- https://jmenichole.github.io/Portfolio-Necromancer/demo/
+- https://jlucus.github.io/Portfolio-Necromancer/
+- https://jlucus.github.io/Portfolio-Necromancer/demo/
+
+**Note**: This repository is maintained by @4eckd and @jlucus
 
 ### Important Notes
 

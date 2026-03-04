@@ -4,7 +4,7 @@
 
 Portfolio Necromancer is an automated tool that scrapes your inbox, Google Drive, Docs, Figma links, Slack threads, and old screenshots to auto-build a stunning portfolio site. Perfect for freelancers and creators who are too busy actually doing great work to maintain a portfolio.
 
-**🌐 [View Landing Page](https://jmenichole.github.io/Portfolio-Necromancer/)** | **📚 [Integration Guide](INTEGRATIONS.md)** | **⚡ [Quick Start](QUICKSTART.md)** | **🔌 [API Guide](docs/API_GUIDE.md)**
+**🌐 [View Landing Page](https://jlucus.github.io/Portfolio-Necromancer/)** | **📚 [Integration Guide](INTEGRATIONS.md)** | **⚡ [Quick Start](QUICKSTART.md)** | **🔌 [API Guide](docs/API_GUIDE.md)**
 
 ## ✨ Features
 
@@ -46,7 +46,7 @@ Portfolio Necromancer is an automated tool that scrapes your inbox, Google Drive
 
 ```bash
 # Clone the repository
-git clone https://github.com/jmenichole/Portfolio-Necromancer.git
+git clone https://github.com/jlucus/Portfolio-Necromancer.git
 cd Portfolio-Necromancer
 
 # Install dependencies

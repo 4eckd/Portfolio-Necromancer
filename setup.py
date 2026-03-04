@@ -12,7 +12,7 @@ with open("README.md", "r", encoding="utf-8") as fh:
 setup(
     name="portfolio-necromancer",
     version="0.1.0",
-    author="Portfolio Necromancer Team",
+    author="4eckd and jlucus",
     description="Auto-build portfolio sites from your digital work scattered across various platforms",
     long_description=long_description,
     long_description_content_type="text/markdown",
